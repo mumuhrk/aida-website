@@ -1,0 +1,131 @@
+{
+  "meta": {
+    "title": "Aida あいだ — สตรีม YouTube เข้า Discord",
+    "description": "Discord music bot ฟรี เล่น YouTube จาก Chrome extension ในคลิกเดียว"
+  },
+  "nav": {
+    "features": "ฟีเจอร์",
+    "install": "วิธีใช้",
+    "community": "ชุมชน",
+    "support": "สนับสนุน Aida"
+  },
+  "hero": {
+    "title": "สตรีม YouTube เข้า Discord ในคลิกเดียว",
+    "subtitle": "ติดตั้ง extension → กด ▶ บนหน้า YouTube → เพลงเล่นใน voice channel ของคุณทันที",
+    "ctaInstall": "ติดตั้ง Extension",
+    "ctaInvite": "เชิญบอทเข้า Server"
+  },
+  "status": {
+    "checking": "กำลังเช็ค...",
+    "online": "บอทออนไลน์",
+    "offline": "บอทออฟไลน์",
+    "guilds": "{count} server"
+  },
+  "steps": {
+    "title": "เริ่มใช้งานใน 3 ขั้น",
+    "step1Title": "1. ติดตั้ง Extension",
+    "step1Desc": "โหลดจาก Chrome Web Store ฟรี (รองรับ Chrome / Edge / Brave) — เปิด extension แล้ว login ด้วย Discord",
+    "step2Title": "2. เชิญบอทเข้า Discord",
+    "step2Desc": "กดปุ่ม Invite → เลือก server ของคุณ → ให้สิทธิ์",
+    "step3Title": "3. กดเล่นจาก YouTube",
+    "step3Desc": "เข้า voice channel แล้วกด ▶ บนหน้า YouTube — บอทจะเข้ามาเล่นทันที"
+  },
+  "features": {
+    "title": "ฟีเจอร์",
+    "voiceTitle": "Voice channel auto-detect",
+    "voiceDesc": "บอทรู้เองว่าคุณอยู่ห้องไหน ไม่ต้องพิมพ์ command",
+    "queueTitle": "Queue ระบบเพลงต่อเนื่อง",
+    "queueDesc": "เพิ่มเพลงเข้าคิวได้เรื่อย ๆ บอทเล่นต่อกันเอง",
+    "autoTitle": "Auto mode",
+    "autoDesc": "เปิดโหมด auto → เปลี่ยนคลิป YouTube เมื่อไหร่ บอทเล่นตามอัตโนมัติ",
+    "freeTitle": "ฟรี 100%",
+    "freeDesc": "ไม่มี premium ไม่มีโฆษณา ไม่ต้องสมัครบัญชี",
+    "commandsTitle": "Slash commands",
+    "commandsDesc": "/p, /skip, /queue, /stop ใช้ได้ตรงใน Discord"
+  },
+  "community": {
+    "title": "เข้าร่วมชุมชน",
+    "desc": "แจ้งบั๊ก ขอฟีเจอร์ คุยกับคนใช้งานคนอื่น",
+    "join": "เข้าร่วม Discord Server"
+  },
+  "footer": {
+    "tagline": "Discord music bot โดย Developer ชาวไทย",
+    "privacy": "นโยบายความเป็นส่วนตัว",
+    "terms": "เงื่อนไขการใช้งาน",
+    "contact": "ติดต่อ",
+    "rights": "Make With <3"
+  },
+  "lang": {
+    "switchTo": "เปลี่ยนเป็น English",
+    "current": "ภาษาไทย"
+  },
+  "intro": {
+    "title": "ขอบคุณที่แวะมา",
+    "body": "Aida ถูกพัฒนาโดยผู้พัฒนาคนเดียว เปิดให้ใช้ฟรีไม่จำกัดเวลา ถ้าใช้แล้วชอบ และอยากช่วยค่าเซิร์ฟเวอร์เล็กน้อย ขอบคุณจากใจครับ",
+    "supportTitle": "สนับสนุน (ตามสะดวก)",
+    "supportDesc": "สแกน PromptPay หรือผ่าน Ko-fi ได้เลย — ไม่บังคับนะครับ",
+    "kofiCta": "Ko-fi",
+    "kofiCaption": "Ko-fi สำหรับคนต่างประเทศ",
+    "amountLabel": "จำนวนเงิน (บาท)",
+    "amountPlaceholder": "ใส่หรือไม่ก็ได้",
+    "qrAlt": "QR code PromptPay สำหรับสนับสนุน Aida",
+    "dismiss": "เริ่มใช้งาน",
+    "close": "ปิด"
+  },
+  "privacy": {
+    "title": "นโยบายความเป็นส่วนตัว",
+    "lastUpdated": "ปรับปรุงล่าสุด: 24 พฤษภาคม 2026",
+    "intro": "Aida あいだ (\"เรา\", \"บริการ\") เคารพความเป็นส่วนตัวของผู้ใช้ เอกสารนี้อธิบายว่าเราเก็บข้อมูลอะไร ใช้ทำอะไร และเก็บไว้ที่ไหน",
+    "collectTitle": "ข้อมูลที่เราเก็บ",
+    "collectIntro": "เราเก็บเฉพาะข้อมูลที่จำเป็นสำหรับการทำงานของบอท:",
+    "collectDiscordId": "Discord User ID และ Username — ได้มาผ่าน Discord OAuth (คุณกดยินยอมเอง) ใช้เพื่อระบุว่า user คนไหนอยู่ใน voice channel ไหน",
+    "collectYouTube": "YouTube URLs — เฉพาะ URL ที่คุณกดสั่งเล่นเท่านั้น ส่งไปยัง backend เพื่อดึง stream",
+    "noCollectTitle": "ข้อมูลที่เราไม่เก็บ",
+    "noCollectList": "รหัสผ่าน · ข้อมูลการชำระเงิน · ประวัติการท่องเว็บ · IP address · พฤติกรรมการใช้งาน · analytics",
+    "localTitle": "ข้อมูลที่เก็บใน browser ของคุณ",
+    "localIntro": "Chrome extension เก็บข้อมูลต่อไปนี้ใน chrome.storage (อยู่ในเครื่องคุณ ไม่ส่งไป server):",
+    "localSync": "Sync storage (sync ข้ามเครื่อง): discordUserId, discordUsername",
+    "localLocal": "Local storage (เครื่องเดียว): autoMode, autoCount",
+    "notifyTitle": "การแจ้งเตือนของระบบ",
+    "notifyDesc": "Extension ใช้ chrome.notifications แสดงการแจ้งเตือนแบบเงียบหลังจากที่คุณสั่งงาน เช่น เมื่อ auto-mode เพิ่มเพลงเข้าคิว เมื่อถึงลิมิต 10 เพลงของ auto-mode และเมื่อกด Ctrl+Shift+P เพื่อส่งเพลง การแจ้งเตือนมีเพียงชื่อวิดีโอ ไม่มีข้อมูลส่วนตัว",
+    "tokenTitle": "Discord Access Token",
+    "tokenDesc": "ตอนคุณ login ผ่าน Discord OAuth, extension ได้ access token ชั่วคราวมา ใช้ดึง user info แล้วทิ้งทันที — ไม่เก็บลงเครื่องและไม่ส่งไป server เรา",
+    "serverTitle": "ข้อมูลฝั่ง Server",
+    "serverDesc": "Backend เก็บคิวเพลงไว้ใน memory เท่านั้น — ไม่มีฐานข้อมูล เมื่อบอท restart ทุกอย่างถูกลบ ไม่มีการ log User ID หรือ URL ลงไฟล์",
+    "thirdPartyTitle": "บริการภายนอกที่เกี่ยวข้อง",
+    "thirdPartyIntro": "บริการต่อไปนี้ใช้ในการทำงาน — แต่ละบริการมี privacy policy ของตัวเอง:",
+    "thirdPartyDiscord": "Discord — สำหรับ OAuth และ voice connection",
+    "thirdPartyYouTube": "YouTube — เราดึง stream ผ่าน yt-dlp (ฝั่ง server) ไม่ได้ส่งข้อมูล user คุณไป YouTube",
+    "thirdPartyCloudflare": "Cloudflare — DNS, tunnel, hosting (ดู Cloudflare privacy policy)",
+    "trackingTitle": "Analytics และ Tracking",
+    "trackingDesc": "เว็บไซต์นี้และ extension ไม่มี analytics ไม่มี tracking pixels ไม่มี third-party scripts",
+    "rightsTitle": "สิทธิ์ของคุณ",
+    "rightsDesc": "ลบข้อมูล local ทั้งหมด: ถอนการติดตั้ง extension หรือใช้ chrome://extensions → Storage → Clear · ลบ Discord ID ฝั่ง server: เนื่องจากเราไม่เก็บถาวร แค่หยุดใช้บอทก็เพียงพอ",
+    "contactTitle": "ติดต่อ",
+    "contactDesc": "หากมีคำถามเรื่องความเป็นส่วนตัว ติดต่อได้ที่:"
+  },
+  "terms": {
+    "title": "เงื่อนไขการใช้งาน",
+    "lastUpdated": "ปรับปรุงล่าสุด: 7 พฤษภาคม 2026",
+    "intro": "การใช้งาน Aida あいだ (\"บริการ\") ถือว่าคุณยอมรับเงื่อนไขด้านล่างนี้",
+    "serviceTitle": "เกี่ยวกับบริการ",
+    "serviceDesc": "Aida あいだ เป็น Discord music bot ฟรีพร้อม Chrome extension ที่ช่วยให้คุณเล่น YouTube ใน voice channel ของ Discord ได้ในคลิกเดียว — ดำเนินการโดย hobby developer ไม่ใช่บริษัท",
+    "userTitle": "ความรับผิดชอบของผู้ใช้",
+    "userIntro": "เมื่อใช้งานบริการ คุณตกลงว่า:",
+    "userYouTube": "จะไม่ละเมิด YouTube Terms of Service — บริการนี้ใช้สำหรับการฟังส่วนบุคคลในกลุ่มเล็กเท่านั้น ไม่ใช่สำหรับ commercial broadcasting",
+    "userDiscord": "จะปฏิบัติตาม Discord Terms of Service และ Community Guidelines",
+    "userAbuse": "จะไม่ใช้บริการในทางที่ผิด เช่น spam queue, ทำให้บอทค้าง, หรือพยายาม reverse-engineer API",
+    "userCopyright": "เข้าใจว่าเนื้อหาที่เล่นเป็นความรับผิดชอบของผู้สั่งเล่น",
+    "disclaimerTitle": "ข้อจำกัดความรับผิด",
+    "disclaimerService": "บริการนี้ให้ \"ตามสภาพ\" (as is) ไม่มีการรับประกันความพร้อมใช้งาน",
+    "disclaimerUptime": "ไม่มี SLA — บอทอาจ offline ได้ทุกเมื่อ (เนื่องจาก hosted ที่บ้าน)",
+    "disclaimerDamage": "เราไม่รับผิดชอบความเสียหายใด ๆ ที่เกิดจาก downtime หรือการหยุดให้บริการ",
+    "disclaimerStop": "เราขอสงวนสิทธิ์ในการหยุดให้บริการได้ทุกเมื่อโดยไม่ต้องแจ้งล่วงหน้า",
+    "modificationsTitle": "การแก้ไขเงื่อนไข",
+    "modificationsDesc": "เราอาจแก้ไขเงื่อนไขนี้ได้ตามความจำเป็น โดยจะแจ้งผ่าน Discord community server การใช้งานต่อหลังการแก้ไขถือว่ายอมรับเงื่อนไขใหม่",
+    "lawTitle": "กฎหมายที่ใช้บังคับ",
+    "lawDesc": "เงื่อนไขนี้อยู่ภายใต้กฎหมายแห่งราชอาณาจักรไทย",
+    "contactTitle": "ติดต่อ",
+    "contactDesc": "หากมีคำถามเกี่ยวกับเงื่อนไข ติดต่อ:"
+  }
+}

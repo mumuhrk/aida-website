@@ -1,0 +1,131 @@
+{
+  "meta": {
+    "title": "Aida あいだ — Stream YouTube to Discord",
+    "description": "Free Discord music bot — play YouTube from a Chrome extension in one click"
+  },
+  "nav": {
+    "features": "Features",
+    "install": "Install",
+    "community": "Community",
+    "support": "Support Aida"
+  },
+  "hero": {
+    "title": "Stream YouTube to Discord in one click",
+    "subtitle": "Install the extension → click ▶ on any YouTube page → music plays in your voice channel instantly",
+    "ctaInstall": "Install Extension",
+    "ctaInvite": "Invite Bot to Server"
+  },
+  "status": {
+    "checking": "Checking...",
+    "online": "Bot online",
+    "offline": "Bot offline",
+    "guilds": "{count} servers"
+  },
+  "steps": {
+    "title": "Get started in 3 steps",
+    "step1Title": "1. Install the extension",
+    "step1Desc": "Free from the Chrome Web Store (Chrome / Edge / Brave) — then open the extension and log in with Discord",
+    "step2Title": "2. Invite the bot to Discord",
+    "step2Desc": "Click Invite → pick your server → grant permissions",
+    "step3Title": "3. Click play on YouTube",
+    "step3Desc": "Join a voice channel, then click ▶ on YouTube — the bot joins and plays instantly"
+  },
+  "features": {
+    "title": "Features",
+    "voiceTitle": "Voice channel auto-detect",
+    "voiceDesc": "The bot knows which channel you're in — no commands needed",
+    "queueTitle": "Continuous queue",
+    "queueDesc": "Add tracks freely; the bot plays them back-to-back",
+    "autoTitle": "Auto mode",
+    "autoDesc": "Enable auto mode → switch YouTube videos and the bot follows along automatically",
+    "freeTitle": "100% free",
+    "freeDesc": "No premium tier, no ads, no signup required",
+    "commandsTitle": "Slash commands",
+    "commandsDesc": "/p, /skip, /queue, /stop work natively in Discord"
+  },
+  "community": {
+    "title": "Join the community",
+    "desc": "Report bugs, request features, chat with other users",
+    "join": "Join Discord Server"
+  },
+  "footer": {
+    "tagline": "Discord music bot by a Thai developer",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "contact": "Contact",
+    "rights": "Made with ♥"
+  },
+  "lang": {
+    "switchTo": "Switch to Thai",
+    "current": "English"
+  },
+  "intro": {
+    "title": "Thanks for stopping by",
+    "body": "Aida is built and maintained by one developer. It's free to use with no time limit and no premium tier. If it's been helpful and you'd like to chip in for server costs, it means a lot.",
+    "supportTitle": "Support (entirely optional)",
+    "supportDesc": "Scan the PromptPay QR or use Ko-fi — only if you want to.",
+    "amountLabel": "Amount (THB)",
+    "amountPlaceholder": "Any amount",
+    "kofiCta": "Ko-fi",
+    "kofiCaption": "Ko-fi works internationally",
+    "qrAlt": "PromptPay QR code to support Aida",
+    "dismiss": "Got it",
+    "close": "Close"
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated: May 24, 2026",
+    "intro": "Aida あいだ (\"we\", \"the service\") respects user privacy. This document explains what data we collect, how we use it, and where it is stored.",
+    "collectTitle": "Data we collect",
+    "collectIntro": "We only collect data strictly required for the bot to function:",
+    "collectDiscordId": "Discord User ID and Username — obtained via Discord OAuth (with your explicit consent). Used to identify which user is in which voice channel.",
+    "collectYouTube": "YouTube URLs — only URLs you actively send for playback. Forwarded to our backend to extract the audio stream.",
+    "noCollectTitle": "Data we do NOT collect",
+    "noCollectList": "Passwords · payment information · browsing history · IP addresses · usage analytics · behavioral tracking",
+    "localTitle": "Data stored in your browser",
+    "localIntro": "The Chrome extension stores the following in chrome.storage (on your device only — never sent to our server):",
+    "localSync": "Sync storage (synced across devices): discordUserId, discordUsername",
+    "localLocal": "Local storage (device-specific): autoMode, autoCount",
+    "notifyTitle": "System notifications",
+    "notifyDesc": "The extension uses chrome.notifications to show a silent system notification after user-initiated actions: when auto-mode adds a track, when the 10-track auto-mode limit is reached, and the result of the Ctrl+Shift+P keyboard shortcut. Notifications contain only the video title and never include personal data.",
+    "tokenTitle": "Discord Access Token",
+    "tokenDesc": "When you log in via Discord OAuth, the extension receives a temporary access token, uses it to fetch your user info, then discards it immediately — it is never stored locally or sent to our server.",
+    "serverTitle": "Server-side data",
+    "serverDesc": "The backend keeps the queue in memory only — no database. When the bot restarts, everything is wiped. We do not log User IDs or URLs to disk.",
+    "thirdPartyTitle": "Third-party services",
+    "thirdPartyIntro": "The following services are involved in operation — each has its own privacy policy:",
+    "thirdPartyDiscord": "Discord — for OAuth and voice connection",
+    "thirdPartyYouTube": "YouTube — we extract streams via yt-dlp (server-side); your data is not sent to YouTube",
+    "thirdPartyCloudflare": "Cloudflare — DNS, tunnel, hosting (see Cloudflare's privacy policy)",
+    "trackingTitle": "Analytics and tracking",
+    "trackingDesc": "This website and the extension contain no analytics, no tracking pixels, and no third-party scripts.",
+    "rightsTitle": "Your rights",
+    "rightsDesc": "Delete all local data: uninstall the extension or use chrome://extensions → Storage → Clear · Delete server-side Discord ID: since we don't persist it, simply stop using the bot is sufficient.",
+    "contactTitle": "Contact",
+    "contactDesc": "If you have privacy questions, contact:"
+  },
+  "terms": {
+    "title": "Terms of Service",
+    "lastUpdated": "Last updated: May 7, 2026",
+    "intro": "By using Aida あいだ (\"the service\") you agree to the terms below.",
+    "serviceTitle": "About the service",
+    "serviceDesc": "Aida あいだ is a free Discord music bot with a Chrome extension that lets you play YouTube in Discord voice channels in one click — operated by a hobby developer, not a company.",
+    "userTitle": "User responsibilities",
+    "userIntro": "By using the service, you agree that:",
+    "userYouTube": "You will not violate YouTube's Terms of Service — this service is for personal listening in small groups only, not commercial broadcasting",
+    "userDiscord": "You will follow Discord's Terms of Service and Community Guidelines",
+    "userAbuse": "You will not abuse the service — no spamming the queue, no attempts to crash the bot, no reverse-engineering the API",
+    "userCopyright": "You acknowledge that content played is the responsibility of the user requesting it",
+    "disclaimerTitle": "Disclaimer of warranty",
+    "disclaimerService": "The service is provided \"as is\" with no warranty of availability",
+    "disclaimerUptime": "There is no SLA — the bot may go offline at any time (it is hosted from a residential setup)",
+    "disclaimerDamage": "We are not liable for any damages arising from downtime or service interruption",
+    "disclaimerStop": "We reserve the right to discontinue the service at any time without notice",
+    "modificationsTitle": "Changes to these terms",
+    "modificationsDesc": "We may modify these terms as needed and will announce changes via the Discord community server. Continued use after modification constitutes acceptance of the new terms.",
+    "lawTitle": "Governing law",
+    "lawDesc": "These terms are governed by the laws of the Kingdom of Thailand.",
+    "contactTitle": "Contact",
+    "contactDesc": "For questions about these terms, contact:"
+  }
+}

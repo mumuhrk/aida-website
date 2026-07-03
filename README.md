@@ -1,5 +1,9 @@
 # Aida Website
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Next.js](https://img.shields.io/badge/Next.js-15-000000?logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
+
 Landing page + Privacy Policy + Terms of Service for the Aida あいだ Discord music bot.
 Static site, deployed to Cloudflare Pages.
 
@@ -85,3 +89,15 @@ If Chrome extension changes data collection behavior:
 The endpoint must return `{ status: 'ok', guilds: <number>, uptime: <seconds> }`.
 
 If you change the API base URL, update `SITE.apiBase` in `config.ts`.
+
+## Related repositories
+
+Part of the **Aida** project:
+
+- 🤖 [aida-discord-bot](https://github.com/mumuhrk/aida-discord-bot) — the Discord music bot + REST API
+- 🌐 **aida-website** — this repo (landing page, privacy & terms)
+- 🧩 [aida-extension](https://github.com/mumuhrk/aida-extension) — Chrome extension
+
+## License
+
+[MIT](LICENSE)
